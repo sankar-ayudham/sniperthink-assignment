@@ -16,7 +16,7 @@ const InterestForm = () => {
     setStatus('loading');
     
     try {
-      const response = await axios.post('http://localhost:5000/api/interest', formData);
+      const response = await axios.post('https://sniperthink-assignment-7ylw.onrender.com/api/interest', formData);
       setStatus('success');
       setMessage(response.data.message);
       setFormData({ name: '', email: '', selectedStep: '' }); // reset form
